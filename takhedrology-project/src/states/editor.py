@@ -1,0 +1,36 @@
+"""Conversation states for the Topic Editor."""
+
+from enum import IntEnum
+
+
+class EditorState(IntEnum):
+    """States for the topic editor conversation flow."""
+
+    TOPIC_LIST = 0
+    SECTION_MENU = 1
+    AWAIT_CONTENT = 2
+    PREVIEW = 3
+    DELETE_CONFIRM = 4
+    AWAITING_MEDIA = 5
+    AWAIT_REF_TITLE = 6
+    AWAIT_REF_TYPE = 7
+    AWAIT_REF_AUTHORS = 8
+    AWAIT_REF_JOURNAL = 9
+    AWAIT_REF_YEAR = 10
+    AWAIT_REF_DOI = 11
+    AWAIT_REF_URL = 12
+    AWAIT_MCQ_QUESTION = 13
+    AWAIT_MCQ_OPT_A = 14
+    AWAIT_MCQ_OPT_B = 15
+    AWAIT_MCQ_OPT_C = 16
+    AWAIT_MCQ_OPT_D = 17
+    AWAIT_MCQ_ANSWER = 18
+    AWAIT_MCQ_EXPLANATION = 19
+    AWAIT_DRUG_GENERIC = 20
+    AWAIT_DRUG_TRADE = 21
+    AWAIT_DRUG_CLASS = 22
+    AWAIT_DRUG_ROUTE = 23
+    AWAIT_DRUG_PREGNANCY = 24
+    AWAIT_DRUG_CONTROLLED = 25
+    MCQ_CONFIRM = 26
+    AWAIT_DESCRIPTION = 27

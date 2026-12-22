@@ -1,0 +1,1 @@
+# Conftest placeholder – test setup is handled in tests.test_functional

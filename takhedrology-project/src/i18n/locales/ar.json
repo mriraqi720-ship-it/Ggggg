@@ -1,0 +1,893 @@
+{
+  "start": {
+    "welcome": {
+      "title": "👋 أهلاً بك في **Takhedrology**",
+      "subtitle": "منصتك التعليمية المتخصصة في **التخدير والعناية المركزة**.",
+      "features": "📚 دراسة الأدوية التخديرية وإدارة المسالك الهوائية وأجهزة التنفس\n🧮 استخدام الحاسبات الطبية السريرية\n📝 تدريب على اختبارات الأسئلة المتعددة\n⭐ حفظ المواضيع المفضلة لديك",
+      "select": "اختر القسم للبدء:",
+      "message": "👋 أهلًا بك في تخديرولوجي\n\nمنصة تعليمية متخصصة في **التخدير والعناية المركزة**، تجمع لك المعرفة الطبية، المحتوى التعليمي، والأدوات التي تحتاجها في مكان واحد.\n\n**اختر ما تريد واستكشف:**"
+    }
+  },
+  "menu": {
+    "drugs": "💊 علم الأدوية",
+    "airway": "🫁 المجرى التنفسي",
+    "ventilator": "🖥️ أجهزة التخدير",
+    "protocols": "📋 البروتوكولات السريرية",
+    "lectures": "📚 المحتوى التعليمي",
+    "calculators": "🧮 الحاسبات الطبية",
+    "mcq": "📝 الاختبارات",
+    "bookmarks": "⭐ المفضلة",
+    "profile": "👤 الحساب",
+    "settings": "⚙️ الإعدادات"
+  },
+  "commands": {
+    "start": "بدء البوت",
+    "admin": "فتح لوحة التحكم"
+  },
+  "settings": {
+    "title": "⚙️ الإعدادات",
+    "language": "🌐 تغيير اللغة",
+    "language.current": "اللغة الحالية: {language}",
+    "back": "← العودة للقائمة الرئيسية"
+  },
+  "language": {
+    "title": "🌐 اختر اللغة",
+    "select": "اختر اللغة التي تفضلها:",
+    "confirmed": "تم تغيير اللغة إلى العربية ✅",
+    "en": "🇬🇧 English",
+    "ar": "🇸🇦 العربية"
+  },
+  "error": {
+    "general": "⚠️ حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+    "not_found": "🔍 العنصر المطلوب غير متاح حالياً."
+  },
+  "common": {
+    "back": "← رجوع",
+    "cancel": "❌ إلغاء",
+    "loading": "⏳ جاري التحميل...",
+    "home": "🏠 الرئيسية",
+    "all": "🔍 البحث في جميع الأقسام"
+  },
+  "tree": {
+    "admin": {
+      "title": "🧭 **شجرة المحتوى**\n\nأقسام ومواضيع فرعية ومtopics مُدارة من قاعدة البيانات.",
+      "btn_add_section": "➕ إضافة قسم",
+      "btn_add_subsection": "➕ إضافة قسم فرعي",
+      "btn_add_topic": "➕ إضافة موضوع",
+      "btn_manage": "📂 إدارة",
+      "nodes_title": "📂 **إدارة {parent_name}**",
+      "section_title": "📂 **القسم: {name}**\n\nالحالة: {active}\nالترتيب: {order}\nعدد الأبناء: {count}",
+      "subsection_title": "📁 **القسم الفرعي: {name}**\n\nالحالة: {active}\nالترتيب: {order}\nعدد الأبناء: {count}",
+      "topic_title": "📚 **الموضوع: {title}**\n\nالحالة: {status}",
+      "ref_list_title": "📄 **المراجع**\n\n{references}",
+      "btn_rename": "✏️ إعادة التسمية",
+      "btn_children": "📂 الأبناء",
+      "btn_toggle": "🔄 تبديل",
+      "btn_delete": "🗑 حذف",
+      "btn_edit_title": "✏️ العنوان",
+      "btn_edit_text": "📝 المحتوى",
+      "btn_publish": "🚀 نشر",
+      "btn_refs": "📄 المراجع",
+      "btn_add_ref": "➕ إضافة مرجع",
+      "btn_confirm": "✅ تأكيد",
+      "btn_reorder": "إعادة ترتيب",
+      "prompt_section_name": "✏️ أدخل **اسم القسم**:",
+      "prompt_subsection_name": "✏️ أدخل **اسم القسم الفرعي**:",
+      "prompt_topic_title": "✏️ أدخل **عنوان الموضوع**:",
+      "prompt_topic_parent": "➕ اختر **الحاوية** لهذا الموضوع:",
+      "prompt_rich_text": "📝 أرسل **محتوى النص المنسق** (أو أرسل /cancel لتركه فارغاً):",
+      "prompt_ref_title": "📄 أدخل **عنوان المرجع**:",
+      "prompt_ref_authors": "👤 أدخل **المؤلفين** (أو /cancel للتخطي):",
+      "prompt_ref_journal": "📔 أدخل **الدورية** (أو /cancel للتخطي):",
+      "prompt_ref_year": "📅 أدخل **السنة** (أو /cancel للتخطي):",
+      "saved": "✅ تم الحفظ.",
+      "section_added": "✅ **تمت إضافة القسم:** {name}",
+      "subsection_added": "✅ **تمت إضافة القسم الفرعي:** {name}",
+      "topic_added": "✅ **تمت إضافة الموضوع:** {title}",
+      "ref_added": "✅ **تمت إضافة المرجع.**",
+      "deleted": "🗑 **تم الحذف.**",
+      "delete_confirm": "🗑 **حذف العنصر**\n\nهل أنت متأكد من حذف \"{name}\"؟\n\nسيتم أيضاً حذف {count} عنصر فرعي.\n\nلا يمكن التراجع عن هذه العملية.",
+      "delete_topic_confirm": "🗑 **حذف الموضوع**\n\nهل أنت متأكد من حذف الموضوع \"{title}\"؟\n\nلا يمكن التراجع عن هذه العملية.",
+      "delete_ref_confirm": "🗑 **حذف المرجع**\n\nهل أنت متأكد من حذف المرجع \"{title}\"؟\n\nلا يمكن التراجع عن هذه العملية.",
+      "aborted": "❌ أُلغيت العملية.",
+      "err_empty": "⚠️ لا يمكن أن يكون الإدخال فارغاً.",
+      "err_not_found": "⚠️ العنصر غير موجود.",
+      "err_bad_parent": "⚠️ يجب إضافة المواضيع داخل قسم فرعي، والأقسام الفرعية داخل قسم.",
+      "err_year": "⚠️ أدخل سنة صحيحة (مثلاً 2022).",
+      "err_cycle": "⚠️ لا يمكن نقل العنصر تحت ذريعته.",
+      "btn_pages": "📄 الصفحات",
+      "btn_add_page": "➕ إضافة صفحة",
+      "pages_title": "📄 **الصفحات — {title}**\n\n{pages}\n\nالصفحات تقسيم داخلي للموضوع وليست مستويات إضافية في شجرة المحتوى.",
+      "page_prompt_seed": "📝 يحتوي هذا الموضوع على نص موجود.\n\nهل تريد استخدامه **كـ [Page 1]**، أم البدء بمحتوى صفحة جديد؟",
+      "btn_page_use_topic_text": "✅ استخدام الموجود كـ [Page 1]",
+      "btn_page_new_text": "🆕 بدء صفحة جديدة",
+      "prompt_page_text": "📝 أرسل **نص هذه الصفحة** (أو /cancel لتركها فارغة):",
+      "page_added": "✅ **تمت إضافة الصفحة.**",
+      "page_edit_title": "📝 تعديل [Page {n}]",
+      "page_delete_confirm": "🗑 **حذف الصفحة**\n\nهل أنت متأكد من حذف {label}؟\n\nلا يمكن التراجع عن هذه العملية.",
+      "topic_has_pages": "ℹ️ يستخدم هذا الموضوع {count} صفحة — لا يُعرض حقل النص الرئيسي للمستخدمين."
+    },
+    "user": {
+      "title": "📂 **{name}**\n\nاختر قسماً:",
+      "empty": "📂 لا يوجد محتوى متاح بعد.",
+      "topics_empty": "📭 لا توجد مواضيع في هذا القسم بعد.",
+      "references": "📄 المراجع",
+      "refs_empty": "📄 لا توجد مراجع لهذا الموضوع.",
+      "page_label": "[الصفحة {n}]",
+      "page_next": "التالي ›",
+      "page_prev": "‹ السابق",
+      "page_menu": "📑 الصفحات ({count})",
+      "pages_title": "📑 **الصفحات — {title}**",
+      "page_edit": "✏️ تعديل الصفحة",
+      "topic_edit": "✏️ تعديل الموضوع"
+    }
+  },
+  "legacy": {
+    "btn_open": "🧺 المواضيع القديمة",
+    "admin": {
+      "title": "🧺 **المواضيع القديمة**\n\nالمواضيع القديمة التي لم تُنقل بعد إلى التسلسل الجديد. يُحافظ على المحتوى والوسائط والمراجع عند النقل.",
+      "empty": "✅ لا توجد مواضيع قديمة متبقية — كل موضوع أصبح داخل قسم فرعي.",
+      "btn_move": "نقل",
+      "btn_view": "عرض",
+      "prompt_section": "**جاري النقل:** {title}\n\nاختر القسم المطلوب:",
+      "prompt_subsection": "**جاري النقل:** {title} ← **{section}**\n\nاختر القسم الفرعي المطلوب:",
+      "moved": "✅ نُقل \"{title}\" إلى **{section}** / **{subsection}**.",
+      "already_moved": "تم نقل هذا الموضوع مسبقاً؛ تم تحديث القائمة.",
+      "no_subsection": "لا يحتوي هذا القسم على قسم فرعي بعد. أنشئ قسماً فرعياً من اللوحة العادية ثم أعد المحاولة."
+    }
+  },
+  "search": {
+    "title": "🔎 البحث",
+    "select_module": "🔍 اختر القسم الذي تريد البحث فيه:",
+    "prompt_module": "🔎 اكتب كلمة البحث في قسم {module}:",
+    "prompt_all": "🔎 اكتب كلمة البحث (سيتم البحث في جميع الأقسام):",
+    "results_count": "🔍 عُثر على {count} نتيجة لـ \"{query}\":",
+    "no_results": "🔍 لم تُعثر على نتائج تطابق \"{query}\".\n\nجرب استخدام كلمة مختلفة أو تحقق من الإملاء.",
+    "new_search": "🔍 بحث جديد",
+    "cancelled": "❌ تم إلغاء عملية البحث.",
+    "topic_placeholder": "📄 صفحة الموضوع قيد الإعداد!\n\nرقم الموضوع: {id}\n\nستكون صفحات المواضيع التفصيلية متاحة في التحديثات القادمة.",
+    "module": {
+      "drugs": "الأدوية التخديرية",
+      "airway": "المسالك الهوائية",
+      "ventilator": "أجهزة التنفس",
+      "protocols": "البروتوكولات السريرية",
+      "lectures": "المحاضرات"
+    }
+  },
+  "module": {
+    "header": "{icon} **{name}**\n\n📖 {count} مواضيع متاحة\n\nاختر موضوعاً للدراسة:",
+    "empty": "{icon} **{name}**\n\n📭 لا توجد مواضيع متاحة حالياً في هذا القسم.\n\nالمحتوى قيد الإعداد — تحقق مرة أخرى قريباً!",
+    "back_to_topics": "← العودة للمواضيع"
+  },
+  "topic": {
+    "read_more": "📖 قراءة الموضوع كاملاً",
+    "bookmark": "⭐ إضافة للمفضلة",
+    "back_module": "← العودة لقسم {module}"
+  },
+  "calc": {
+    "title": "الحاسبات الطبية",
+    "empty": "لا توجد حاسبات متاحة حالياً.",
+    "not_found": "الحاسبة غير موجودة.",
+    "tap_to_enter": "اضغط للإدخال",
+    "input_optional": "(اختياري)",
+    "result_header": "النتيجة",
+    "reference": "المراجع:",
+    "formula_method": "المعادلة:",
+    "btn_calculate": "احسب",
+    "btn_recalculate": "إعادة الحساب",
+    "btn_back_to_list": "قائمة الحاسبات",
+    "btn_back_to_form": "رجوع إلى النموذج",
+    "btn_back_to_menu": "القائمة الرئيسية",
+    "btn_back": "رجوع",
+    "btn_save": "حفظ",
+    "btn_cancel": "إلغاء",
+    "btn_enable": "تفعيل",
+    "btn_disable": "تعطيل",
+    "btn_edit": "تعديل",
+    "btn_delete": "حذف",
+    "btn_up": "أعلى",
+    "btn_down": "أسفل",
+    "input_prompt": "أدخل <b>{name}</b> ({unit}):",
+    "input_current": "الحالي: {value} {unit}",
+    "input_error": "{error}",
+    "select_prompt": "اختر <b>{name}</b>:",
+    "missing_fields": "يرجى إدخال جميع القيم أولاً.\nناقص: {names}",
+    "validation_errors": "أخطاء في التحقق:",
+    "session_expired": "انتهت الجلسة. يرجى البدء من جديد.",
+    "enter_valid_number": "يرجى إدخال رقم صحيح.\n\n{error}",
+    "invalid_value": "قيمة غير صالحة.\n\n{error}",
+    "section": {
+      "inputs": "بيانات الحالة:",
+      "result": "القياسات المحسوبة:",
+      "interpretation": "التقييم السريري:",
+      "reference": "ملاحظات مرجعية:",
+      "divider": "───────────────────"
+    },
+    "input": {
+      "weight": "الوزن",
+      "height": "الطول",
+      "sbp": "الضغط الانقباضي",
+      "dbp": "الضغط الانبساطي",
+      "age_group": "فئة المريض",
+      "weight_kg": "الوزن",
+      "age_years": "العمر",
+      "sex": "الجنس",
+      "ph": "pH",
+      "paco2": "PaCO₂",
+      "hco3": "HCO₃⁻",
+      "na": "الصوديوم (Na⁺)",
+      "cl": "الكلوريد (Cl⁻)",
+      "age_unit": "وحدة العمر",
+      "age_months": "العمر",
+      "blood_loss": "فقدان الدم المقدر",
+      "hours": "ساعات الصيام"
+    },
+    "choice": {
+      "Male": "Male",
+      "Female": "Female",
+      "Months": "Months",
+      "Years": "Years",
+      "Infant (<1 year)": "Infant (<1 yr)",
+      "Child (>1 year)": "Child (>1 yr)",
+      "Adult": "Adult"
+    },
+    "classify": {
+      "Underweight": "نقص الوزن",
+      "Normal": "طبيعي",
+      "Overweight": "زيادة الوزن",
+      "Obese": "سمنة",
+      "Critically Low": "منخفض جداً",
+      "Low": "منخفض",
+      "Elevated": "مرتفع",
+      "High": "مرتفع جداً"
+    },
+    "names": {
+      "bmi": "Body Mass Index (BMI)",
+      "map": "Mean Arterial Pressure (MAP)",
+      "ett": "ETT Size & Depth",
+      "ibw": "Ideal Body Weight (IBW)",
+      "pediatric_weight": "Pediatric Weight",
+      "maintenance_fluid": "Maintenance Fluid",
+      "fluid_deficit": "Fluid Deficit",
+      "acid_base_balance": "Acid-Base Balance",
+      "blood_loss_replacement": "Blood Loss Replacement"
+    },
+    "references": {
+      "bmi": "المعدل الطبيعي: 18.5–24.9 kg/m² (منظمة الصحة العالمية)",
+      "map": "المعدل الطبيعي: 70–100 mmHg",
+      "ett": "• المعادلات\n - للطفل > 1 سنة:\n  لحساب ID: Age/4 + 4\n  لحساب Depth: Age/2 + 12\n  لحساب Cuffed: نفس القياس − 0.5",
+      "ibw": "معادلة Devine (1974): ذكر = 50 + 0.91(H−152)، أنثى = 45.5 + 0.91(H−152)",
+      "pediatric_weight": "الرضيع: 0.5 × الأشهر + 4; 1–5 سنوات: 2 × السنوات + 8; 5–12 سنة: 3 × السنوات + 7",
+      "maintenance_fluid": "• الحساب وفق قاعدة 4-2-1\nأول 10 kg: 4 mL/kg/hr\nثاني 10 kg: 2 mL/kg/hr\nالوزن المتبقي: 1 mL/kg/hr",
+      "fluid_deficit": "• يعوض fluid deficit خلال 3 ساعات\n في الأولى يعطى 50% والباقي يقسم على الساعتين لكل منهما 25%",
+      "acid_base_balance": "فجوة الأنيونات الطبيعية: 8–12 mEq/L؛ PaCO2 المتوقع = 1.5×HCO3+8±2",
+      "blood_loss_replacement": "• عن فقدان 3ml من الدم تعوض 3ml من محاليل Crytsalloids\n• والنسبة 1:1 عند استخدام محلول Albumin 5%"
+    },
+    "errors": {
+      "bmi": {
+        "weight": "يجب أن يكون الوزن بين 1 و500 kg.",
+        "height": "يجب أن يكون الطول بين 20 و300 cm."
+      },
+      "map": {
+        "sbp": "يجب أن يكون الانقباضي بين 40 و300 mmHg.",
+        "dbp": "يجب أن يكون الانبساطي بين 10 و200 mmHg.",
+        "extra_0": "يجب أن يكون الضغط الانبساطي أقل من الانقباضي."
+      },
+      "ett": {
+        "age_group": "يرجى اختيار فئة المريض.",
+        "weight_kg": "يجب أن يكون الوزن بين 0.1 و100 kg.",
+        "age_years": "يجب أن يكون العمر بين 0.1 و18 سنة.",
+        "extra_0": "الوزن مطلوب للرضّع.",
+        "extra_1": "العمر مطلوب للأطفال أكبر من سنة."
+      },
+      "ibw": {
+        "sex": "يرجى اختيار ذكر أو أنثى.",
+        "height": "يجب أن يكون الطول بين 100 و250 cm."
+      },
+      "pediatric_weight": {
+        "age_unit": "يرجى اختيار وحدة العمر.",
+        "age_months": "يجب أن يكون العمر بين 1 و60 شهراً.",
+        "age_years": "يجب أن يكون العمر بين 0.1 و12 سنة.",
+        "extra_0": "يجب أن يكون العمر بالأشهر بين 1 و60.",
+        "extra_1": "يجب أن يكون العمر بالسنوات بين 0.1 و12."
+      },
+      "maintenance_fluid": {
+        "weight": "يجب أن يكون الوزن بين 0.5 و150 kg."
+      },
+      "fluid_deficit": {
+        "weight": "يجب أن يكون الوزن بين 0.5 و150 kg.",
+        "hours": "يجب أن تكون الساعات بين 0.5 و168."
+      },
+      "acid_base_balance": {
+        "ph": "يجب أن تكون قيمة pH بين 6.0 و8.0.",
+        "paco2": "يجب أن تكون PaCO2 بين 5 و120 mmHg.",
+        "hco3": "يجب أن تكون HCO3 بين 1 و80 mEq/L.",
+        "na": "يجب أن يكون الصوديوم بين 100 و200 mEq/L.",
+        "cl": "يجب أن يكون الكلوريد بين 50 و150 mEq/L."
+      },
+      "blood_loss_replacement": {
+        "blood_loss": "يجب أن يكون فقدان الدم بين 1 و10,000 mL."
+      }
+    },
+    "interp": {
+      "bmi_underweight": "مؤشر كتلة الجسم (BMI) أقل من الطبيعي (<18.5). يُنصح باستشارة أخصائي التغذية لخطة زيادة وزن مناسبة.",
+      "bmi_normal": "مؤشر كتلة الجسم (BMI) ضمن المعدل الطبيعي (18.5–24.9). يُنصح بالحفاظ على غذاء متوازن ونشاط بدني منتظم.",
+      "bmi_overweight": "مؤشر كتلة الجسم (BMI) أعلى قليلاً من الطبيعي (25–29.9). يُنصح بنشاط بدني منتظم وضبط الغذاء لخفض الوزن تدريجياً.",
+      "bmi_obese": "مؤشر كتلة الجسم (BMI) يشير إلى سمنة (≥30). يُنصح باستشارة طبية لبرنامج فعال لإدارة الوزن.",
+      "map_critically_low": "انخفاض شديد في MAP (<60 mmHg). قد يدل على صدمة أو نزيف نشط؛ يتطلب تدخلاً عاجلاً.",
+      "map_low": "MAP منخفض (60–70 mmHg) مع ضعف محتمل لتروية الأعضاء. يُنصح بالمراقبة المستمرة والسوائل أو المرفعات الوعائية عند الحاجة.",
+      "map_normal": "MAP ضمن المعدل الطبيعي (70–100 mmHg) وتروية كافية للأعضاء.",
+      "map_elevated": "ارتفاع في MAP (100–115 mmHg). يُنصح بمراقبة الضغط وتقييم المخاطر القلبية الوعائية.",
+      "map_high": "ارتفاع شديد في MAP (>115 mmHg). يُنصح ببدء العلاج الخافض للضغط مع المراقبة.",
+      "ett_infant": "يُحدَّد قطر أنبوب التهوئة الرغامية (ETT) حسب الوزن. تُستخدم الأنابيب غير المجعّدة للرضّع أقل من سنة، وعمق الإدخال = 6 + الوزن (kg) cm عند الشفة.",
+      "ett_child": "قطر الأنبوب غير المجعّد = العمر/4 + 4 mm، والمجعّد = غير المجعّد − 0.5 mm. عمق الإدخال = العمر/2 + 12 cm.",
+      "ett_adult": "هذه القياسات تمثل القيم المعتمدة. يجب قياس (Cuff Pressure) بانتظام بعد التثبيت للوقاية من Ischemia في الـ Trachea، والتأكد من التهوئة المتساوية للرئتين من خلال (Auscultation).",
+      "ibw_male": "الوزن المثالي (IBW) حسب صيغة Devine للذكور. يُستخدم مرجعاً في حساب جرعات الأدوية وضبط إعدادات جهاز التهوية الميكانيكية.",
+      "ibw_female": "الوزن المثالي (IBW) حسب صيغة Devine للإناث. يُستخدم مرجعاً في حساب جرعات الأدوية وضبط إعدادات جهاز التهوية الميكانيكية.",
+      "ped_weight_months": "الوزن المقدر = (0.5 × العمر بالأشهر) + 4 kg، ويُستخدم للأطفال حتى نحو عمر العامين.",
+      "ped_weight_years_low": "الوزن المقدر = (2 × العمر بالسنوات) + 8 kg، للأطفال من سنة إلى خمس سنوات.",
+      "ped_weight_years_high": "الوزن المقدر = (3 × العمر بالسنوات) + 7 kg، للأطفال من خمس إلى اثنتي عشرة سنة.",
+      "maintenance_low": "معدل السوائل الصيانية للوزن ≤10 kg وفق قاعدة 4-2-1: 4 mL/kg/hr.",
+      "maintenance_mid": "معدل السوائل الصيانية وفق قاعدة 4-2-1: 4 mL/kg/hr لأول 10 kg، ثم 2 mL/kg/hr لكل kg ضمن الـ 10 kg التالية.",
+      "maintenance_high": "معدل السوائل الصيانية وفق قاعدة 4-2-1: 4 mL/kg/hr لأول 10 kg، ثم 2 mL/kg/hr للـ 10 kg التالية، ثم 1 mL/kg/hr لكل kg فوق 20 kg.",
+      "fluid_deficit": "يُعوَّض عجز السوائل خلال 3 ساعات: الساعة الأولى 50% من العجز مضافاً إليها الصيانية، ثم 25% + الصيانية في كلٍّ من الساعتين الثانية والثالثة. يُعدَّل المعدل حسب الاستجابة السريرية.",
+      "blood_loss": "يُعوَّض فقدان الدم بمحاليل البلورات بنسبة 3:1 (3 mL بلورات لكل 1 mL دم فاقد)، أو بالألبومين 5% بنسبة 1:1. تُقيَّم الحالة الدموية باستمرار لتوجيه العلاج الإضافي.",
+      "acid_base": "يُستخدم حساب فراغ الأنيون (Anion Gap) وصيغة Winter وتحليل Delta Gap لتحديد الاضطراب الأساسي وتقييم مدى كفاية التعويض التنفسي."
+    },
+    "admin": {
+      "title": "إدارة الحاسبات\n\nفعّل أو عدّل أو أضف حاسبات:",
+      "empty": "لا توجد حاسبات مُعرّفة.",
+      "add_title": "إضافة حاسبة\n\nالخطوة 1: اختر حاسبة مُسجّلة:",
+      "add_name": "إضافة حاسبة\n\nالحساب: {calc}\n\nالخطوة 2: أدخل اسم العرض (أو اضغط Enter للاسم الافتراضي):",
+      "add_desc": "الخطوة 3: أدخل الوصف (أو اضغط Enter للوصف الافتراضي):",
+      "add_result_label": "الخطوة 4: أدخل وصف النتيجة (مثال: BMI):",
+      "add_result_unit": "الخطوة 5: أدخل وحدة النتيجة (مثال: kg/m²):",
+      "add_review": "إضافة حاسبة — مراجعة\n\nالاسم: {name}\nالوصف: {desc}\nالحساب: {calc}\nالنتيجة: {label} ({unit})\nالحالة: مُفعّلة\n\nحفظ هذه الحاسبة؟",
+      "add_saved": "تم حفظ الحاسبة '{name}'.",
+      "add_unknown": "حساب غير معروف.",
+      "add_no_data": "لا توجد بيانات لحفظها.",
+      "add_duplicate": "توجد حاسبة بنفس المعرف '{slug}' بالفعل.",
+      "add_cancel": "إضافة حاسبة",
+      "view": "الحاسبة: {name}\nالمعرف: {slug}\nالوصف: {desc}\nالنتيجة: {label} ({unit})\nالحالة: {status}\nالترتيب: {order}",
+      "view_not_found": "الحاسبة غير موجودة.",
+      "status_enabled": "مُفعّلة",
+      "status_disabled": "مُعطّلة",
+      "btn_add": "إضافة حاسبة",
+      "btn_back": "رجوع",
+      "btn_cover_set": "تعيين / تغيير الغلاف",
+      "btn_cover_preview": "معاينة الغلاف",
+      "btn_cover_remove": "إزالة الغلاف",
+      "cover_link": "صورة الغلاف: {name}",
+      "cover_none": "صورة الغلاف: — لا توجد",
+      "cover_prompt": "أرسل صورة لاستخدامها كغلاف لحاسبة '{name}'.\n\nسيتم استبدال الغلاف الحالي (إن وُجد).",
+      "cover_load_failed": "تعذّر تحميل صورة الغلاف.",
+      "content_title": "محتوى الحاسبات (للعرض فقط)\n\nاختر حاسبة:",
+      "content_select_lang": "{name}\n\nاختر اللغة:",
+      "content_view_header": "{name}\n────────────────\nاللغة: {view_lang}\n\n{readonly}",
+      "content_readonly": "👁 عرض للقراءة فقط — لا تتوفر إمكانية التعديل بعد.",
+      "content_section": "[{section}]  الترتيب={position}  مرئي={visibility}\nالعنوان: {title}\nالمحتوى:\n{content}",
+      "content_meta": "[{section}]  الترتيب={position}  مرئي={visibility}\nالعنوان: {title}",
+      "content_missing": "[{section}] — غير موجود (لا يوجد صف في قاعدة البيانات)",
+      "content_label_block": "وصف النتيجة ({section}):",
+      "content_empty": "لا توجد صفوف محتوى محفوظة لهذه الحاسبة/اللغة بعد.",
+      "btn_content_viewer": "📄 عارض المحتوى",
+      "btn_lang_en": "English",
+      "btn_lang_ar": "العربية (Arabic)",
+      "btn_back_to_calcs": "⬅️ قائمة الحاسبات",
+      "btn_edit": "✏ تعديل المحتوى",
+      "edit_select_title": "{name} — {view_lang}\n\nاختر قسماً لتعديله:",
+      "sec_title": "العنوان",
+      "sec_label": "وصف النتيجة",
+      "sec_case_data": "بيانات الحالة",
+      "sec_results": "القياسات",
+      "sec_assessment": "التقييم",
+      "sec_references": "المراجع",
+      "edit_header": "تعديل: {section}\nالحاسبة: {name}\nاللغة: {view_lang}\n\nالمحتوى الحالي:\n{current}\n\nأرسل النص البديل الآن، أو اضغط إلغاء.",
+      "edit_saved": "تم الحفظ.",
+      "edit_cancelled": "تم الإلغاء — لم يتغير أي شيء.",
+      "err_empty": "مرفوض: لا يجوز أن يكون المحتوى فارغًا. لم يتم حفظ أي شيء.",
+      "err_no_row": "مرفوض: لا يوجد صف محفوظ لهذا القسم. لم يتم حفظ أي شيء.",
+      "err_unknown_slug": "مرفوض: حاسبة غير معروفة. لم يتم حفظ أي شيء.",
+      "err_bad_lang": "مرفوض: لغة غير صالحة. لم يتم حفظ أي شيء.",
+      "err_bad_section": "مرفوض: قسم غير معروف. لم يتم حفظ أي شيء.",
+      "btn_preview_save": "💾 حفظ",
+      "btn_preview_edit": "✏️ تعديل",
+      "btn_preview_cancel": "✖️ إلغاء",
+      "preview_title": "{name} — {view_lang}\nالقسم: {section}\n\nمسودة فقط — لن تتغير قاعدة البيانات حتى تضغط حفظ.",
+      "preview_proposed": "المحتوى المقترح:\n{proposed}",
+      "preview_page": "معاينة الصفحة الفعلية:",
+      "preview_render_error": "لا يمكن إجراء حساب تجريبي — يتم عرض مسودتك فقط.",
+      "struct_btn": "🧩 الهيكل",
+      "struct_title": "الهيكل — {name} ({view_lang})",
+      "btn_struct_preview": "👁 معاينة",
+      "struct_saved": "تم حفظ الهيكل.",
+      "err_dup_position": "مواقع الأقسام مكررة — لا يمكن إعادة الترتيب.",
+      "err_row_missing": "صف القسم المخزّن غير موجود."
+    },
+    "ab": {
+      "ph": {
+        "normal": "pH طبيعي",
+        "acidemia": "حموضة الدم (Acidemia)",
+        "alkalemia": "قلوية الدم (Alkalemia)",
+        "explain_low": "قيمة pH = {val}، وهي أقل من 7.40، بالتالي الاتجاه الأساسي للحالة هو Acidosis.",
+        "explain_high": "قيمة pH = {val}، وهي أعلى من 7.40، بالتالي الاتجاه الأساسي للحالة هو Alkalosis.",
+        "explain_normal": "قيمة pH = {val}، وهي ضمن النطاق الطبيعي."
+      },
+      "resp": {
+        "appropriate": "تعويض تنفسي مناسب",
+        "over": "قلوية تنفسية (تعويض زائد)",
+        "under": "حموضة تنفسية (نقص التعويض)"
+      },
+      "ag": {
+        "elevated": "مرتفع",
+        "low": "منخفض",
+        "normal": "طبيعي",
+        "reference": "القيمة الطبيعية لـ Anion Gap هي تقريباً 8–12 mEq/L.",
+        "verdict_high": "قيمة AG = {val} mEq/L مرتفعة، بالتالي توجد High Anion Gap Metabolic Acidosis.",
+        "verdict_low": "قيمة AG = {val} mEq/L منخفضة.",
+        "verdict_normal": "قيمة AG = {val} mEq/L ضمن النطاق الطبيعي."
+      },
+      "dx": {
+        "high_ag": "حموضة أيضية بفراغ أنيون مرتفع (High Anion Gap Metabolic Acidosis)",
+        "non_ag": "حموضة أيضية بدون فراغ أنيون (Non-Anion Gap Metabolic Acidosis)",
+        "met_alk": "قلوية أيضية (Metabolic Alkalosis)",
+        "normal": "حالة حمض-قاعدة طبيعية"
+      },
+      "section": {
+        "analysis": "التحليل:",
+        "result": "النتيجة النهائية:"
+      },
+      "case_prefix": "قيمة {symbol}:",
+      "step": {
+        "first": "أولاً",
+        "second": "ثانياً",
+        "third": "ثالثاً",
+        "fourth": "رابعاً",
+        "fifth": "خامساً"
+      },
+      "topic": {
+        "ph": "تحليل pH",
+        "primary": "تحديد الاضطراب الأساسي",
+        "ag": "Anion Gap",
+        "compensation": "تقييم التعويض",
+        "delta": "Delta AG"
+      },
+      "prim": {
+        "none": "لا يظهر اضطراب أساسي واضح من قيم pH وPaCO₂ وHCO₃⁻ الحالية.",
+        "explain_hco3_low": "قيمة HCO₃⁻ = {val} mEq/L، وهي منخفضة بشكل واضح، بالتالي الاضطراب الأساسي هو Metabolic Acidosis.",
+        "explain_hco3_high": "قيمة HCO₃⁻ = {val} mEq/L، وهي مرتفعة بشكل واضح، بالتالي الاضطراب الأساسي هو Metabolic Alkalosis.",
+        "explain_paco2_high": "قيمة PaCO₂ = {val} mmHg، وهي مرتفعة، بالتالي الاضطراب الأساسي هو Respiratory Acidosis.",
+        "explain_paco2_low": "قيمة PaCO₂ = {val} mmHg، وهي منخفضة، بالتالي الاضطراب الأساسي هو Respiratory Alkalosis."
+      },
+      "comp": {
+        "winters_title": "Winter’s Formula",
+        "expected_line": "Expected PaCO₂ = {exp} ± 2 mmHg",
+        "measured_line": "Measured PaCO₂ = {val} mmHg",
+        "range_sentence": "القيمة المتوقعة لـ PaCO₂ تتراوح بين {lo}–{hi} mmHg.",
+        "measured_within": "قيمة PaCO₂ المقاسة = {val} mmHg، وهي ضمن المجال المتوقع.",
+        "measured_above": "قيمة PaCO₂ المقاسة = {val} mmHg، وهي أعلى من المجال المتوقع.",
+        "measured_below": "قيمة PaCO₂ المقاسة = {val} mmHg، وهي أدنى من المجال المتوقع.",
+        "verdict_ok": "بالتالي التعويض التنفسي مناسب.",
+        "verdict_insufficient": "بالتالي التعويض التنفسي غير كافٍ، وهذا يشير إلى وجود Additional Respiratory Acidosis مصاحب.",
+        "verdict_excess": "بالتالي هناك تعويض تنفسي زائد، وهذا يشير إلى وجود Additional Respiratory Alkalosis مصاحب.",
+        "resp_title": "تقييم التعويض الأيضي (HCO₃⁻):",
+        "resp_extra_acid": "قيمة HCO₃⁻ المقاسة ({val} mEq/L) أدنى من النطاق المتوقع ({lo}–{hi} mEq/L)، مما يشير إلى وجود Metabolic Acidosis إضافية.",
+        "resp_extra_alk": "قيمة HCO₃⁻ المقاسة ({val} mEq/L) أعلى من النطاق المتوقع ({lo}–{hi} mEq/L)، مما يشير إلى وجود Metabolic Alkalosis إضافية.",
+        "resp_ok": "قيمة HCO₃⁻ المقاسة ({val} mEq/L) ضمن النطاق المتوقع ({lo}–{hi} mEq/L) للتعويض."
+      },
+      "delta": {
+        "line": "Delta AG = AG − 10 = {delta}",
+        "corrected_line": "Corrected HCO₃⁻ = Delta AG + HCO₃⁻ = {corr} mEq/L",
+        "high": "القيمة المصححة أعلى من 26 mEq/L، بالتالي توجد Metabolic Alkalosis إضافية.",
+        "low": "القيمة المصححة أدنى من 22 mEq/L، بالتالي توجد Metabolic Acidosis إضافية (Non-Anion Gap).",
+        "mid": "القيمة المصححة ضمن المدى الطبيعي، لا يوجد اضطراب أيضي إضافي."
+      },
+      "sum": {
+        "multi_intro": "Mixed Acid–Base Disorder:",
+        "single_note": "اضطراب واحد مرصود حسب القيم المدخلة."
+      },
+      "finding": {
+        "paco2_high": "مرتفع (أكثر من 45 mmHg)، بالتالي Respiratory Acidosis",
+        "paco2_low": "منخفض (أقل من 35 mmHg)، بالتالي Respiratory Alkalosis",
+        "paco2_normal": "ضمن النطاق الطبيعي (35–45 mmHg)",
+        "paco2_ok": "ضمن النطاق المتوقع — Compensation مناسبة",
+        "hco3_low": "منخفض، بالتالي Metabolic Acidosis",
+        "hco3_high": "مرتفع، بالتالي Metabolic Alkalosis",
+        "hco3_ok": "ضمن النطاق الطبيعي (22–26 mEq/L)"
+      },
+      "lbl": {
+        "primary": "الاضطراب الأولي",
+        "associated": "الاضطراب المصاحب",
+        "compensation": "الحالة التنفسية",
+        "mixed": "Mixed Acid–Base Disorder",
+        "no_met_disorder": "لا يوجد اضطراب أيضي مصاحب",
+        "acid_side": "pH في الجهة الحامضة من 7.4",
+        "alk_side": "pH في الجهة القاعدية من 7.4"
+      }
+    },
+    "results": {
+      "fluid_total_deficit": "العجز الكلي",
+      "fluid_hour_replacement": "تعويض الساعة {n}",
+      "bl_crystalloid": "التعويض (بCrystalloids)",
+      "bl_albumin": "التعويض (بAlbumin 5%)"
+    },
+    "ett": {
+      "label_id": "ETT ID",
+      "label_depth": "Depth to teeths",
+      "if_uncuffed": "- إذا كان Uncuffed = {val} mm",
+      "if_cuffed": "- إذا كان Cuffed = {val} mm",
+      "depth_value": "- {val} cm"
+    },
+    "names_short": {
+      "bmi": "BMI",
+      "map": "MAP",
+      "ett": "ETT",
+      "ibw": "IBW",
+      "acid_base_balance": "Acid-Base Balance",
+      "pediatric_weight": "Pediatric Weight",
+      "maintenance_fluid": "Maintenance Fluid",
+      "fluid_deficit": "Fluid Deficit",
+      "blood_loss_replacement": "Blood Loss Replacement"
+    }
+  },
+  "placeholder": {
+    "coming_soon": "🚧 **{feature}** — قيد الإعداد!\n\nهذه الميزة قيد التطوير حالياً.\nترقبوا التحديثات!",
+    "calculators": "🧮 **الحاسبات الطبية** — قيد الإعداد!\n\nحاسبات سريرية للتخدير:\n• التصنيف الفيزيائي حسب ASA\n• درجة Mallampati\n• تقييم صعوبة المسالك الهوائية\n• حسابات جرعات الأدوية\n• والمزيد...\n\nقيد التطوير — تحقق مرة أخرى قريباً!",
+    "mcq": "📝 **اختبارات MCQ** — قيد الإعداد!\n\nتدرب على أسئلة الاختيار من متعدد:\n• فarmacology الأدوية\n• إدارة المسالك الهوائية\n• أوضاع التنفس الصناعي\n• البروتوكولات السريرية\n• والمزيد...\n\nقيد التطوير — تحقق مرة أخرى قريباً!",
+    "bookmarks": "⭐ **المفضلة** — قيد الإعداد!\n\nاحفظ مواضيعك المفضلة للوصول السريع.\n\nقيد التطوير — تحقق مرة أخرى قريباً!",
+    "profile": "👤 **حسابي** — قيد الإعداد!\n\nتابع تقدمك وإنجازاتك وإحصائيات الدراسة.\n\nقيد التطوير — تحقق مرة أخرى قريباً!"
+  },
+  "viewer": {
+    "section_placeholder": "🚧 {title} — قيد الإعداد!\n\nسيتم توفير هذا القسم في تحديث قادم.",
+    "back_home": "🏠 القائمة الرئيسية",
+    "gallery": "🖼 معرض ({count})",
+    "videos": "🎥 فيديوهات ({count})",
+    "documents": "📄 مستندات ({count})",
+    "media_heading": "\n\n<b>الوسائط:</b> {items}",
+    "references": {
+      "title": "المراجع ({count})",
+      "empty": "لا توجد مراجع متاحة.",
+      "count": "📖 {count} مرجع/مراجع",
+      "open": "[{i}] فتح"
+    },
+    "mcq": {
+      "finish": "إنهاء الاختبار",
+      "score": "اكتمل الاختبار!\n\nالنتيجة: {correct}/{total} ({percentage}%)",
+      "no_questions": "لا توجد أسئلة اختبار مرتبطة بهذا الموضوع بعد.",
+      "summary": "\n<b>أسئلة الاختبار:</b> 📝 {count} سؤال — اضغط على الاختبار أدناه للتدرب"
+    }
+  },
+  "proto": {
+    "title": "<b>{name}</b>",
+    "class": "<b>الفئة:</b> {value}",
+    "trade": "<b>الاسم التجاري:</b> {value}",
+    "intro_title": "<b>معلومات الدواء</b>",
+    "header": {
+      "trade": "<b>الاسم التجاري:</b> {value}",
+      "class": "<b>الفئة:</b> {value}"
+    },
+    "nav_prompt": "اختر القسم الذي تريد استعراضه:",
+    "section": {
+      "general_info": "معلومات الدواء",
+      "dosage": "الجرعات",
+      "mechanism": "آلية العمل",
+      "side_effects": "الآثار الجانبية",
+      "indications": "الاستخدامات",
+      "contraindications": "موانع الاستعمال",
+      "pharmacokinetics": "الاستقلاب والإطراح",
+      "clinical_pearls": "ملاحظات التخدير"
+    },
+    "references": "المراجع",
+    "mcqs": "أسئلة الاختبار",
+    "favorites": "⭐ المفضلة",
+    "share": "↗️ مشاركة",
+    "back": "← رجوع",
+    "edit": "✏️ تعديل",
+    "edit_drug_details": "✏️ تعديل بيانات الدواء",
+    "edit_general": "✏️ تعديل معلومات الدواء"
+  },
+  "admin": {
+    "access_denied": "⛔ غير مصرح بالوصول\n\nليس لديك صلاحية للوصول إلى لوحة التحكم.",
+    "menu": {
+      "title": "**لوحة الإدارة**\n\nاختر التصنيف الذي تريد إدارته:"
+    },
+    "btn": {
+      "dashboard": "لوحة المعلومات",
+      "content": "إدارة المحتوى",
+      "media": "الوسائط",
+      "mcq": "بنك الأسئلة",
+      "mcq_add": "إضافة سؤال",
+      "exams_manage": "إدارة الاختبارات",
+      "references": "المراجع",
+      "users": "المستخدمون",
+      "statistics": "الإحصائيات",
+      "settings": "الإعدادات",
+      "topics": "المواضيع",
+      "sections": "الأقسام",
+      "home": "الرئيسية",
+      "cat_content": "المحتوى",
+      "cat_exams": "الاختبارات",
+      "cat_system": "النظام",
+      "calculators": "الحاسبات",
+      "airway": "المجرى التنفسي",
+      "tests": "الاختبارات",
+      "gallery": "المعرض",
+      "search": "البحث",
+      "content_area": "المحتوى",
+      "calculators_area": "الحاسبات الطبية"
+    },
+    "category": {
+      "content_title": "**المحتوى**\n\nاختر الإجراء المطلوب:",
+      "exams_title": "**الاختبارات**\n\nاختر الإجراء المطلوب:",
+      "system_title": "**النظام**\n\nاختر الإجراء المطلوب:"
+    },
+    "dashboard": {
+      "title": "📊 **لوحة المعلومات**\n\n{stats}",
+      "modules": "📦 الأقسام: {count}",
+      "topics": "📖 المواضيع: {count}",
+      "published": "✅ المنشورة: {count}",
+      "draft": "📝 المسودات: {count}",
+      "media": "📷 الوسائط: {count}",
+      "mcqs": "📝 الأسئلة: {count}",
+      "references": "📚 المراجع: {count}",
+      "users": "👥 المستخدمون: {count}",
+      "recent_title": "\n🕐 **النشاط الأخير:**\n",
+      "no_activity": "📭 لا يوجد نشاط حديث.",
+      "recent_item": "• {title}\n  القسم: {module} • {date}",
+      "btn_refresh": "🔄 تحديث",
+      "btn_content": "📚 إدارة المحتوى"
+    },
+    "content": {
+      "title": "📚 **إدارة المحتوى**\n\nاختر الإجراء المطلوب:",
+      "add": "➕ إضافة موضوع",
+      "edit": "✏ تعديل موضوع",
+      "search": "🔍 بحث في المواضيع",
+      "browse_module": "📂 تصفح حسب القسم",
+      "draft_topics": "📄 المواضيع المسودة",
+      "published_topics": "✅ المواضيع المنشورة"
+    },
+    "topic_list": {
+      "title": "📖 **{title}**\n\n{count} مواضيع\n\nاختر موضوعاً لعرضه:",
+      "item": "📖 {title}\n    القسم: {module} • {status} • {date}",
+      "empty": "📭 لا توجد مواضيع.",
+      "filter_module": "📂 القسم: {module}",
+      "filter_status": "الحالة: {status}",
+      "showing": "عرض {start}–{end} من {total}"
+    },
+    "topic_detail": {
+      "title": "📖 **{title}**",
+      "module": "📂 القسم: {module}",
+      "status": "📋 الحالة: {status}",
+      "updated": "🕐 آخر تحديث: {date}",
+      "created": "📅 تاريخ الإنشاء: {date}",
+      "btn_edit": "✏ تعديل الموضوع",
+      "btn_back": "← العودة للقائمة"
+    },
+    "pagination": {
+      "info": "{start}–{end} من {total}",
+      "prev": "⬅ السابق",
+      "next": "التالي ➡"
+    },
+    "add": {
+      "module_prompt": "📚 اختر **القسم** لإضافة الموضوع إليه:",
+      "module_selected": "✅ تم اختيار القسم: **{module_name}**\n\nسيتم إضافة إنشاء المواضيع قريباً.",
+      "topic_prompt": "📝 إنشاء موضوع للقسم رقم {module_id} — قيد الإعداد!",
+      "topic_confirm": "✅ تمت إضافة الموضوع بنجاح!",
+      "topic_cancelled": "❌ تم إلغاء إنشاء الموضوع."
+    },
+    "edit": {
+      "topic_prompt": "✏ **تعديل الموضوع** — قيد الإعداد!\n\nسيتوفر تعديل المواضيع في تحديث قادم.",
+      "topic_selected": "✅ تم اختيار الموضوع للتعديل.",
+      "topic_cancelled": "❌ تم إلغاء التعديل.",
+      "topic_instruction": "لتعديل هذا الموضوع، استخدم الأمر:\n\n/editor {topic_id}\n\nسيتم فتح محرر المواضيع الكامل."
+    },
+    "search": {
+      "topic_prompt": "🔍 **بحث في المواضيع**\n\nاكتب اسم الموضوع للبحث:",
+      "topic_results": "🔍 عُثر على {count} مواضيع:",
+      "topic_no_results": "🔍 لم تُعثر على مواضيع.",
+      "topic_cancelled": "❌ تم إلغاء البحث."
+    },
+    "import": {
+      "btn": "📥 استيراد إكسل",
+      "prompt": "📥 **استيراد إكسل — تشغيل تجريبي**\n\nأرسل ملف **.xlsx** للتحقق منه.\n\nالملف يُقرأ ويُفحص **فقط** — لن يُكتب أي شيء في قاعدة البيانات.\n\nسيعرض التقرير الصفوف المكتشفة والأعمدة وربط الحقول والحقول الناقصة والتكرارات.",
+      "invalid_type": "❌ يتم قبول ملفات **.xlsx** فقط.\n\nيرجى إرسال ملف إكسل بامتداد `.xlsx`.",
+      "error_read": "❌ تعذّرت قراءة الملف.\n\nالملف ليس ملف إكسل صالحاً أو أنه تالف. يرجى إرسال ملف `.xlsx` صالح.",
+      "report_title": "📥 **تقرير الاستيراد — تشغيل تجريبي**",
+      "report_file": "📄 الملف: {name}",
+      "report_rows": "📊 الصفوف المكتشفة: {total} ({valid} صالح، {invalid} غير صالح)",
+      "report_columns": "🧾 الأعمدة المكتشفة: {count}",
+      "report_mapping": "**ربط الحقول:**",
+      "report_unmapped": "⚠️ أعمدة غير مرتبطة: {names}",
+      "report_unmapped_will_not": "⚠️ لن يتم استيراد هذه الأعمدة.",
+      "report_unmapped_similar": "⚠️ \"{name}\" يشبه حقلاً مدعوماً ({hints}) — تحقق من اسم العمود.",
+      "report_ignored": "⏭ أعمدة تم تجاهلها عمداً (لن تُستورد): {names}",
+      "report_rows_detected": "**الصفوف المكتشفة:**",
+      "report_invalid": "غير صالح — ينقص الاسم العام",
+      "report_missing": "**الحقول الناقصة:**",
+      "report_missing_inline": "ناقص: {fields}",
+      "report_rows_num": "الصفوف: {numbers}",
+      "report_duplicates": "**التكرارات:**",
+      "report_exists": "• \"{name}\" موجود بالفعل في قاعدة البيانات (الموضوع رقم {topic_id})",
+      "report_none": "• لا توجد أسماء عامة مكررة في الملف.",
+      "report_more": "… و{count} صفوف إضافية",
+      "report_empty": "⚠️ لا توجد أعمدة أو صفوف بيانات في \"{name}\".\n\nتأكد من أن الصف الأول يحتوي على عناوين الأعمدة وأن كل صف تالٍ يحتوي على دواء واحد.",
+      "report_dry_run": "🔒 **لم يتم إجراء أي تغييرات على قاعدة البيانات (تشغيل تجريبي).**",
+      "confirm_btn": "✅ تأكيد الاستيراد",
+      "confirm_prompt": "⚠️ راجع تقرير التشغيل التجريبي أعلاه.\n\nاضغط **تأكيد الاستيراد** لكتابة {count} دواء/أدوية في قاعدة البيانات:\n• تُتخطى الخلايا الفارغة (لا تُنشأ أقسام فارغة)\n• تُحدَّث الأدوية الموجودة في مكانها\n• تُستورد التكرارات داخل الملف مرة واحدة",
+      "result_title": "📥 **نتيجة استيراد إكسل**",
+      "result_summary": "📊 تمت معالجة {total} صف(وف): ✅ {created} مُنشأ، 🔄 {updated} مُحدَّث، ⏭ {skipped} مُتخطى",
+      "result_created": "**مُنشأ:**",
+      "result_updated": "**مُحدَّث:**",
+      "result_skipped": "**مُتخطى:**",
+      "result_failed": "❌ **فشل الاستيراد.** لم تُكتب أي تغييرات في قاعدة البيانات.",
+      "result_rolled_back": "🔒 تم التراجع عن جميع تغييرات قاعدة البيانات. صحّح الملف وحاول مرة أخرى.",
+      "result_more": "… و{count} إضافية",
+      "nothing_to_import": "⚠️ لا توجد صفوف صالحة للاستيراد (جميع الصفوف تفتقد الاسم العام).",
+      "no_session": "⚠️ انتهت جلسة الاستيراد. يرجى إرسال ملف `.xlsx` مرة أخرى."
+    },
+    "back_main": "← العودة للوحة التحكم",
+    "back_content": "← العودة لإدارة المحتوى",
+    "home": "🏠 لوحة التحكم",
+    "nav": {
+      "content_title": "**المحتوى**\n\nإدارة محتوى المشروع حسب القسم.",
+      "calculators_title": "**الحاسبات الطبية**\n\nإدارة الحاسبات.",
+      "tests_title": "**الاختبارات**\n\nإدارة الاختبارات حسب القسم والموضوع.",
+      "gallery_title": "**المعرض**\n\nإدارة الصور حسب القسم والموضوع.",
+      "users_title": "**المستخدمون**\n\nعرض المستخدمين والنشاط.",
+      "search_title": "**البحث**\n\nالبحث في المحتوى المُدار."
+    },
+    "content_sections": {
+      "title": "**أقسام المحتوى**\n\nاختر قسم المحتوى:",
+      "drugs": "الأدوية",
+      "airway": "المجرى التنفسي",
+      "equipment": "معدات التخدير",
+      "protocols": "البروتوكولات السريرية",
+      "lectures": "المحاضرات",
+      "mcqs": "أسئلة الاختيار",
+      "other": "أخرى",
+      "edit_section": "تعديل"
+    },
+    "drugs": {
+      "title": "**الأدوية**\n\nإدارة مواضيع الأدوية.",
+      "add_topic": "إضافة موضوع",
+      "manage_topics": "إدارة المواضيع"
+    },
+    "calcs": {
+      "reorder": "إعادة الترتيب"
+    },
+    "reorder": {
+      "btn": "إعادة الترتيب",
+      "title": "**إعادة الترتيب**\n\nاختر العنصر الأول:",
+      "prompt_a": "**إعادة الترتيب**\n\nالمحدد: {a}\nاختر الآن العنصر المراد تبديله:",
+      "prompt_b": "**إعادة الترتيب**\n\nالمحدد: {a}\nالمحدد للتبديل: {b}",
+      "swap_btn": "تبديل",
+      "swapped": "تم تحديث الترتيب.",
+      "cancel": "إلغاء",
+      "selected": "المحدد"
+    },
+    "tests": {
+      "add": "إضافة اختبار",
+      "manage": "إدارة الاختبارات",
+      "add_title": "**إضافة اختبار**\n\nاختر القسم:",
+      "manage_title": "**إدارة الاختبارات**\n\nاختر القسم:",
+      "prompt_section": "اختر القسم:",
+      "prompt_topic": "اختر الموضوع:",
+      "empty": "لا توجد اختبارات.",
+      "no_topics": "لا توجد مواضيع في هذا القسم."
+    },
+    "gallery": {
+      "add": "إضافة صورة",
+      "manage": "إدارة المعرض",
+      "title": "**المعرض**\n\nاختر القسم:",
+      "prompt_section": "اختر القسم:",
+      "prompt_topic": "اختر الموضوع:",
+      "no_media": "لا توجد صور في هذا الموضوع.",
+      "set_cover": "تعيين كغلاف",
+      "preview": "معاينة",
+      "delete": "حذف",
+      "add_image": "**إضافة صورة**\n\nاختر القسم:",
+      "manage_title": "**إدارة المعرض**\n\nصور \"{title}\":",
+      "cover": "غلاف",
+      "remove_cover": "إزالة الغلاف",
+      "reorder": "إعادة الترتيب",
+      "prompt_upload": "أرسل صورة لإضافتها إلى المعرض.",
+      "upload_failed": "فشل رفع الصورة.",
+      "req_photo": "الرجاء إرسال صورة.",
+      "image_added": "تمت إضافة الصورة إلى المعرض.",
+      "cover_set": "تم تحديث الغلاف.",
+      "cover_removed": "تمت إزالة الغلاف.",
+      "delete_confirm": "هل تريد حذف هذه الصورة؟",
+      "delete_ok": "تم حذف الصورة.",
+      "reorder_title": "**إعادة ترتيب المعرض**\n\nاضغط الصورة الأولى ثم الصورة التي تريد المبادلة معها:",
+      "reorder_prompt_a": "الأولى: {a}\n\nالآن اضغط الصورة المراد المبادلة معها.",
+      "reorder_swapped": "تم تحديث الترتيب.",
+      "reorder_selected": "تم اختيار نفس الصورة.",
+      "airway": "المجرى الهوائي",
+      "empty_topic": "لا توجد صور في هذا الموضوع.",
+      "add_photo": "إضافة صورة"
+    },
+    "users": {
+      "all": "جميع المستخدمين",
+      "search": "بحث عن مستخدم",
+      "title": "**المستخدمون**",
+      "empty": "لا يوجد مستخدمون.",
+      "prompt_search": "أدخل اسم مستخدم أو معرف تيليجرام للبحث:",
+      "info_title": "**معلومات المستخدم**",
+      "telegram_id": "معرف تيليجرام",
+      "role": "الدور",
+      "first_seen": "أول ظهور",
+      "last_seen": "آخر ظهور",
+      "activity": "النشاط",
+      "not_found": "المستخدم غير موجود."
+    },
+    "search_area": {
+      "prompt": "أدخل استعلام البحث:",
+      "no_results": "لا توجد نتائج."
+    }
+  },
+  "editor": {
+    "select_topic": "📝 **اختر موضوعاً** للتعديل:",
+    "no_topics": "📭 لا توجد مواضيع متاحة للتعديل.\n\nأنشئ المواضيع أولاً عبر إدارة المحتوى.",
+    "menu_title": "📝 **محرر الموضوع: {title}**\n\nاختر القسم للتعديل:",
+    "header": {
+      "module": "📂 الوحدة: {value}",
+      "status": "📋 الحالة: {value}",
+      "completion": "📊 الاكتمال: {bar} {pct}%",
+      "updated": "🕐 آخر تحديث: {value}"
+    },
+    "section": {
+      "general_info": "📋 معلومات عامة",
+      "references": "📖 المراجع",
+      "media": "🖼 الوسائط",
+      "mcqs": "📝 الأسئلة",
+      "mechanism": "⚙ آلية العمل",
+      "indications": "✅ الاستطبابات",
+      "contraindications": "⛔ موانع الاستطباب",
+      "dosage": "💊 الجرعات",
+      "pharmacokinetics": "📈 الدواء السريري",
+      "side_effects": "⚠ الآثار الجانبية",
+      "clinical_pearls": "💎 لآلئ سريرية",
+      "equipment": "🔧 المعدات",
+      "steps": "📋 الخطوات",
+      "complications": "⚠ المضاعفات",
+      "tips": "💡 نصائح وإرشادات",
+      "parameters": "المعايير",
+      "alarms": "🔔 الإنذارات",
+      "weaning": "📉 معايير الفصل",
+      "decisions": "🔀 نقاط القرار",
+      "evidence": "📊 مستوى الأدلة",
+      "transcript": "📄 النص الكامل",
+      "key_points": "🔑 النقاط الرئيسية",
+      "objectives": "🎯 الأهداف التعليمية",
+      "formula": "🔢 الصيغة",
+      "variables": "🔤 المتغيرات",
+      "output": "📤 وحدة الإخراج",
+      "current": "📋 <b>{title}</b>\n\n{content}",
+      "empty": "📋 <b>{title}</b>\n\n⬜ لا يوجد محتوى بعد.",
+      "prompt": "✏ أرسل المحتوى الجديد لهذا القسم:",
+      "saved": "✅ تم الحفظ: **{title}**"
+    },
+    "media": {
+      "reorder": "إعادة الترتيب (تبديل)"
+    },
+    "publish": "🚀 نشر الموضوع",
+    "publish_placeholder": "🚀 **النشر** — قيد الإعداد!\n\nسيتوفر النشر في تحديث قادم.",
+    "publish_confirm": "🚀 هل أنت متأكد من نشر هذا الموضوع؟",
+    "unpublish": "📤 إلغاء النشر",
+    "unpublish_success": "📤 **تم إلغاء النشر.**\n\n\"{title}\" أصبح مسودة مرة أخرى.",
+    "delete": "🗑 حذف الموضوع",
+    "delete_placeholder": "🗑 **الحذف** — قيد الإعداد!\n\nسيتوفر الحذف في تحديث قادم.",
+    "delete_confirm": "🗑 هل أنت متأكد من حذف هذا الموضوع؟",
+    "mcqs": {
+      "detail": "Q{index}. **{question}**\n\n🇦 {option_a}\n🇧 {option_b}\n🇨 {option_c}\n🇩 {option_d}\n\n✅ **الإجابة الصحيحة:** {answer}\n💡 {explanation}",
+      "delete": "🗑 حذف"
+    },
+    "drug": {
+      "description_label": "📝 الوصف المختصر",
+      "description_current": "📝 **الوصف المختصر**\n\n{description}",
+      "description_empty": "📝 **الوصف المختصر**\n\n⬜ لا يوجد وصف مختصر بعد.",
+      "description_prompt": "✏ أرسل الوصف المختصر الجديد (أو استخدم /cancel للإبقاء على الوصف الحالي):",
+      "description_saved": "✅ تم حفظ الوصف المختصر."
+    }
+  }
+}
